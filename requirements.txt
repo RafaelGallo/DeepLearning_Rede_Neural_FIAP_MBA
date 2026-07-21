@@ -9,7 +9,7 @@ joblib==1.4.2
 # Visualização
 matplotlib==3.8.4
 seaborn==0.13.2
-Pillow==10.3.0
+Pillow==12.3.0
 
 # Machine Learning
 scikit-learn==1.4.2
