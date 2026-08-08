@@ -1,5 +1,5 @@
 # Dashboard
-streamlit==1.35.0
+streamlit==1.54.0
 
 # Manipulação de dados
 pandas==2.2.2
